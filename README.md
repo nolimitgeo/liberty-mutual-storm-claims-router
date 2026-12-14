@@ -8,6 +8,7 @@ The claims were cleaned in a **one-off review by Claude**. Claude read every cla
 
 | File | What it is |
 |---|---|
+| `docs/prompts/2026-12-13-claims-cleaning.md` | The prompt given to Claude for the cleaning, verbatim. |
 | `Liberty Mutual Gulf Coast Hurricane Claims Sample (181 claims).xlsx` | Source data (synthetic), unchanged. |
 | `data/output/liberty_mutual_claims.xlsx` | **The cleaned output.** |
 | `data/review/conflict_register.csv` | Claude's review notes: each conflict between the claim form, the claimant's description and the field photo notes, with exact quotes, a priority and a reason. |
