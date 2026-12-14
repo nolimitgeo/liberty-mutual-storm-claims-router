@@ -1,11 +1,24 @@
-# Secrets
+# Secrets (never commit)
 .env
 .env.*
 !.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+*service-account*.json
+.netrc
 
-# Data files
+# Data files: ignored by default; specific deliverables are allowed below.
+# The claims sample is synthetic (confirmed by the assignment).
 *.xlsx
 *.csv
+~$*.xlsx
+!/Liberty Mutual Gulf Coast Hurricane Claims Sample (181 claims).xlsx
+!/data/review/conflict_register.csv
+!/data/output/liberty_mutual_claims.xlsx
 
 # Python
 __pycache__/
